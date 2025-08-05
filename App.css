@@ -1,0 +1,12 @@
+/* Give the whole app a flexbox layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Make the app at least the full height of the screen */
+}
+
+/* This is the white area in the middle */
+.main-content {
+  flex-grow: 1; /* This tells the content to take up all available empty space */
+  padding: 20px 30px; /* Add some spacing around the content */
+}
